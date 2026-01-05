@@ -1,0 +1,64 @@
+project_id = "ebziewbkmqnlkbypaskk"
+
+[functions.sync-uae-fines]
+verify_jwt = true
+
+[functions.smart-categorize-transaction]
+verify_jwt = true
+
+[functions.process-import]
+verify_jwt = true
+
+[functions.smart-detect]
+verify_jwt = true
+
+[functions.auth0-management]
+verify_jwt = true
+
+[functions.sync-nod-blacklist]
+verify_jwt = true
+
+[functions.commit-import]
+verify_jwt = true
+
+[functions.import-csv]
+verify_jwt = true
+
+[functions.list-storage-buckets]
+verify_jwt = true
+
+[functions.list-storage-files]
+verify_jwt = true
+
+[functions.import-employees]
+verify_jwt = true
+
+[functions.process-payment]
+verify_jwt = true
+
+[functions.manage-customer]
+verify_jwt = true
+
+[functions.manage-rental]
+verify_jwt = true
+
+[functions.manage-vehicle]
+verify_jwt = true
+
+[functions.send-rental-notification]
+verify_jwt = true
+
+[functions.ai-chat]
+verify_jwt = true
+
+[functions.smart-import-fix]
+verify_jwt = true
+
+[functions.calculate-rental-price]
+verify_jwt = true
+
+[functions.sync-eztrack]
+verify_jwt = false
+
+[functions.mark-overdue-rentals]
+verify_jwt = false
