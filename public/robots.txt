@@ -1,2 +1,19 @@
+<<<<<<< HEAD
 User-agent: *
 Disallow:
+=======
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+>>>>>>> 1213d361577f9f8338b20e7a8daa7e7c53af3023

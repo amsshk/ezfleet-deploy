@@ -1,0 +1,2 @@
+{"projectId":"prj_BA7HQcMA5zJqe9FOfDgEy9gsnHWJ","orgId":"team_yEEXQ8cYk0zHmnILZIPZxF7m","projectName":"ezfleet-soft-managment","crons":[{"path":"/api/cron","schedule":"0 10 * * *"}]}
+
